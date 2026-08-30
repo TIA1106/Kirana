@@ -1,0 +1,9 @@
+{
+  "profile": "openai",
+  "env": {
+    "OPENAI_BASE_URL": "https://integrate.api.nvidia.com/v1",
+    "OPENAI_MODEL": "minimaxai/minimax-m2.7",
+    "OPENAI_API_KEY": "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"
+  },
+  "createdAt": "2026-04-03T15:25:43.369Z"
+}

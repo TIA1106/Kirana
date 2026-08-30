@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find S:/Kirana -maxdepth 2 -type f -name *.md -o -name *.json -o -name *.toml -o -name Makefile -o -name *.yaml -o -name *.yml -o -name *.sh)",
+      "Bash(find S:/Kirana -name *.json -o -name package.json -o -name Cargo.toml -o -name go.mod -o -name pyproject.toml)",
+      "Bash(curl:*)"
+    ]
+  }
+}
